@@ -2,7 +2,7 @@
 
 ## Versions and paths
 
-The current manifest, attempt record, and workflow description use protocol `2.0`. Figure semantic lists use `1.0`; terminology cards and optional configuration keep their independent `1.0` contracts. The skill release remains `0.1.0`. Unsupported state versions are handled under [library-state.md](library-state.md); there is no legacy migration.
+The current manifest, attempt record, and workflow description use protocol `2.0`. Figure semantic lists use `1.0`; terminology cards and optional configuration keep their independent `1.0` contracts. The skill release remains `0.1.1`. Unsupported state versions are handled under [library-state.md](library-state.md); there is no legacy migration.
 
 Each figure ID is `d_<uuid>` obtained from a host UUID tool. Reuse it for the same logical figure across updates. Node, relation and group IDs are nonempty stable local slugs, unique across those three collections. Evidence keys are stable local slugs in a separate namespace. Do not derive identity from a timestamp, line number, label or layout. Figure titles and labels follow the document language.
 
