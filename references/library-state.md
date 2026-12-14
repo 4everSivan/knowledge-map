@@ -42,7 +42,7 @@ The confirmed manifest records the last confirmed collection. Update it last aft
 ```json
 {
   "schema_version": "2.0",
-  "skill_version": "0.1.0",
+  "skill_version": "0.1.1",
   "workflow_version": "2.0",
   "project": {"name": "example-project"},
   "library_revision": 1,
