@@ -2,7 +2,7 @@
 name: km
 description: Generate or refresh a source-grounded project knowledge library with Chinese Markdown, reusable terminology cards, and evidence-grounded engineering SVG figures. Use when the user invokes $km, requests /km in a compatible host, or asks to build or update production knowledge documents from project code and original documentation.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Project knowledge library
